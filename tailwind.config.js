@@ -16,6 +16,16 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["Oxygen", "system-ui", "sans-serif"],
+        mono: ["Roboto Mono", "ui-monospace", "monospace"],
+      },
+      // Tap target sizes; Tailwind 3.3 has no min-height scale of its own.
+      minHeight: {
+        11: "2.75rem",
+        12: "3rem",
+        14: "3.5rem",
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

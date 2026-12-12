@@ -1,6 +1,8 @@
 export interface Project {
     title: string;
-    thumbnail: string;
+    /** Path under public/. Featured projects without one show a placeholder. */
+    thumbnail?: string;
+    featured?: boolean;
     description: string;
     date: string;
     technologies: string[];
@@ -11,7 +13,7 @@ export interface Project {
 export const projects: Project[] = [
     {
         title: "Feather",
-        thumbnail: "path",
+        featured: true,
         description: "An app that allows users to record birds nearby and upload them to a global feed where they can connect with a community of nature lovers and collect bird migration data for environmental scientists.",
         date: "February 2023",
         technologies: ["React Native", "SQLite"],
@@ -20,7 +22,7 @@ export const projects: Project[] = [
     },
     {
         title: "LLM Prompt Library",
-        thumbnail: "path",
+        featured: true,
         description: "A prompt library and prompt management system to help employees utilize large language models, allowing users to vote on, sort through, and filter prompts.",
         date: "April 2023",
         technologies: ["React", "TypeScript", "Tailwind CSS", "Express.js", "DynamoDB", "AWS"],
@@ -29,7 +31,8 @@ export const projects: Project[] = [
     },
     {
         title: "Around the Block",
-        thumbnail: "path",
+        featured: true,
+        thumbnail: "/images/around-the-block.png",
         description: "A website to help artists struggling with creative block by providing them with fresh challenges and inspiration from a community of creatives.",
         date: "April 2023",
         technologies: ["Angular", "TypeScript", "HTML/CSS", "Python", "Figma"],
@@ -38,7 +41,6 @@ export const projects: Project[] = [
     },
     {
         title: "Catch",
-        thumbnail: "path",
         description: "A website for a club that modifies toys to be more accessible to disabled children.",
         date: "November 2023",
         technologies: ["React", "JavaScript", "HTML/CSS"],
@@ -47,7 +49,6 @@ export const projects: Project[] = [
     },
     {
         title: "CSXL Workshops",
-        thumbnail: "path",
         description: "A new workshops registration feature for the UNC Computer Science Experience Lab’s website.",
         date: "April 2023",
         technologies: ["Angular", "Python", "Pytest", "SQLAlchemy", "Postgres", "FastAPI"],
@@ -56,7 +57,6 @@ export const projects: Project[] = [
     },
     {
         title: "Kappa Theta Pi Rush",
-        thumbnail: "path",
         description: "A conceptual app designed to streamline the application process of UNC's KTP chapter.",
         date: "April 2023",
         technologies: ["Figma"],
@@ -65,7 +65,6 @@ export const projects: Project[] = [
     },
     {
         title: "Bloom",
-        thumbnail: "path",
         description: "A task-keeping app designed to pair the user's motivation with a virtual plant to care for.",
         date: "Sept 2022",
         technologies: ["Figma"],
@@ -74,7 +73,6 @@ export const projects: Project[] = [
     },
     {
         title: "Polaris Navigation",
-        thumbnail: "path",
         description: "An accessible navigation web app that provides alternative routes to those with limited mobility.",
         date: "May 2022",
         technologies: ["Angular", "HTML/CSS", "Python", "MongoDB", "Figma"],
@@ -83,7 +81,6 @@ export const projects: Project[] = [
     },
     {
         title: "VR Balloon Pop",
-        thumbnail: "path",
         description: "A short VR game where you pop balloons with darts.",
         date: "November 2023",
         technologies: ["Unity", "MetaQuest", "C#", "Blender"],
