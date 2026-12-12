@@ -1,7 +1,6 @@
 import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { sections } from "@/data/site";
-import Logo from "./logo";
+import { sections, site } from "@/data/site";
 import { ModeToggle } from "./mode-toggle";
 import ResumeButton from "./resume-button";
 
@@ -40,8 +39,8 @@ export default function Navbar() {
     return (
         <header className="sticky top-0 z-20 bg-background">
             <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between pl-6 pr-4 md:h-24 md:px-10">
-                <a href="#" onClick={close} aria-label="Elaine Dong, back to top">
-                    <Logo />
+                <a href="#" onClick={close} aria-label={`${site.fullName}, back to top`} className="inline-flex min-h-11 items-center font-mono text-lg font-medium text-muted-foreground transition-colors hover:text-accent">
+                    {site.fullName}
                 </a>
 
                 <nav aria-label="Main" className="hidden items-center gap-8 md:flex">

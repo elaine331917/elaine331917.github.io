@@ -16,6 +16,11 @@ export default function Experience() {
                                 <h3 className="text-lg font-bold leading-normal">
                                     {job.title} · <span className="text-accent">{job.company}</span>
                                 </h3>
+                                {job.previousRoles?.map((role) => (
+                                    <p key={role.title} className="text-sm leading-normal">
+                                        Previously {role.title}, {role.dates}
+                                    </p>
+                                ))}
                                 <p className="leading-[1.7]">{job.description}</p>
                                 <Tags tags={job.skills} />
                             </div>
